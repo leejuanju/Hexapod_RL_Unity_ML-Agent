@@ -1,0 +1,29 @@
+{
+    "HexapodWalker": {
+        "checkpoints": [
+            {
+                "steps": 15427,
+                "file_path": "results\\Hexapod_Test_14\\HexapodWalker\\HexapodWalker-15427.onnx",
+                "reward": -6.358395373086794,
+                "creation_time": 1767396183.5410755,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_14\\HexapodWalker\\HexapodWalker-15427.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 15427,
+            "file_path": "results\\Hexapod_Test_14\\HexapodWalker.onnx",
+            "reward": -6.358395373086794,
+            "creation_time": 1767396183.5410755,
+            "auxillary_file_paths": [
+                "results\\Hexapod_Test_14\\HexapodWalker\\HexapodWalker-15427.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.1.2+cu121"
+    }
+}

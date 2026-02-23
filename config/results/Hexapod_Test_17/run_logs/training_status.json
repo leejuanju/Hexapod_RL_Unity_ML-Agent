@@ -1,0 +1,65 @@
+{
+    "HexapodWalker": {
+        "checkpoints": [
+            {
+                "steps": 7499013,
+                "file_path": "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-7499013.onnx",
+                "reward": 795.1401304047683,
+                "creation_time": 1767407848.0376704,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-7499013.pt"
+                ]
+            },
+            {
+                "steps": 7999013,
+                "file_path": "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-7999013.onnx",
+                "reward": 809.7942055150082,
+                "creation_time": 1767408477.549557,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-7999013.pt"
+                ]
+            },
+            {
+                "steps": 8499026,
+                "file_path": "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-8499026.onnx",
+                "reward": 832.7319702148437,
+                "creation_time": 1767409091.9643576,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-8499026.pt"
+                ]
+            },
+            {
+                "steps": 8999026,
+                "file_path": "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-8999026.onnx",
+                "reward": null,
+                "creation_time": 1767409709.611316,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-8999026.pt"
+                ]
+            },
+            {
+                "steps": 9165026,
+                "file_path": "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-9165026.onnx",
+                "reward": 817.5720558166504,
+                "creation_time": 1767409991.6354861,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-9165026.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 9165026,
+            "file_path": "results\\Hexapod_Test_17\\HexapodWalker.onnx",
+            "reward": 817.5720558166504,
+            "creation_time": 1767409991.6354861,
+            "auxillary_file_paths": [
+                "results\\Hexapod_Test_17\\HexapodWalker\\HexapodWalker-9165026.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.1.2+cu121"
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1767268505",
+        "python_version": "3.10.8 | packaged by conda-forge | (main, Nov 24 2022, 14:07:00) [MSC v.1916 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\leejuan\\anaconda3\\envs\\mlagents\\Scripts\\mlagents-learn config/hexapod_config.yaml --run-id=HexapodRun1-resume",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.1.2+cu121",
+        "numpy_version": "1.23.5",
+        "end_time_seconds": "1767268534"
+    },
+    "total": 29.39642949998961,
+    "count": 1,
+    "self": 0.0072823999798856676,
+    "children": {
+        "run_training.setup": {
+            "total": 0.08402680000290275,
+            "count": 1,
+            "self": 0.08402680000290275
+        },
+        "TrainerController.start_learning": {
+            "total": 29.30512030000682,
+            "count": 1,
+            "self": 0.00031969998963177204,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 29.304790800000774,
+                    "count": 1,
+                    "self": 29.304790800000774
+                },
+                "trainer_threads": {
+                    "total": 2.200016751885414e-06,
+                    "count": 1,
+                    "self": 2.200016751885414e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 7.599999662488699e-06,
+                    "count": 1,
+                    "self": 7.599999662488699e-06
+                }
+            }
+        }
+    }
+}

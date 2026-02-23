@@ -1,0 +1,65 @@
+{
+    "HexapodWalker": {
+        "checkpoints": [
+            {
+                "steps": 5499000,
+                "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-5499000.onnx",
+                "reward": 0.0,
+                "creation_time": 1767382660.7992501,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-5499000.pt"
+                ]
+            },
+            {
+                "steps": 5999000,
+                "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-5999000.onnx",
+                "reward": 0.0,
+                "creation_time": 1767383115.1354117,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-5999000.pt"
+                ]
+            },
+            {
+                "steps": 6499000,
+                "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-6499000.onnx",
+                "reward": 0.0,
+                "creation_time": 1767383592.3673792,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-6499000.pt"
+                ]
+            },
+            {
+                "steps": 6999000,
+                "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-6999000.onnx",
+                "reward": 0.0,
+                "creation_time": 1767384052.1975126,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-6999000.pt"
+                ]
+            },
+            {
+                "steps": 7328000,
+                "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-7328000.onnx",
+                "reward": null,
+                "creation_time": 1767384382.7381396,
+                "auxillary_file_paths": [
+                    "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-7328000.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 7328000,
+            "file_path": "results\\Hexapod_Residual_Test_03\\HexapodWalker.onnx",
+            "reward": null,
+            "creation_time": 1767384382.7381396,
+            "auxillary_file_paths": [
+                "results\\Hexapod_Residual_Test_03\\HexapodWalker\\HexapodWalker-7328000.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.1.2+cu121"
+    }
+}
